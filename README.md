@@ -2,7 +2,7 @@
 
 **CS Student @ Western University** | AI/ML & Full Stack Engineer | Graduating April 2026
 
-I build intelligent systems — from RAG pipelines and LLM applications to scalable full-stack apps and distributed systems. Currently seeking **Software Engineering / AI Engineering** roles for 2026.
+I build intelligent systems - from RAG pipelines and LLM applications to scalable full-stack apps and distributed systems. Currently seeking **Software Engineering / AI Engineering** roles for 2026.
 
 ---
 
